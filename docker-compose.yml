@@ -1,0 +1,11 @@
+services:
+  pansou:
+    image: pansou-flynas-custom:2026.11.14-amd64
+    container_name: pansou
+    restart: unless-stopped
+    ports:
+      - "8088:80"
+    environment:
+      - TZ=Asia/Shanghai
+    volumes:
+      - ./data/pansou:/app/data
