@@ -1,0 +1,7 @@
+data/
+*.tar
+*.log
+.env
+.env.*
+.DS_Store
+Thumbs.db
